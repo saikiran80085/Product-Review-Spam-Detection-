@@ -1,0 +1,6 @@
+{
+  "name": "ReviewGuard — Product Review & Spam Authenticity Analyzer",
+  "description": "Multi-dataset machine learning and NLP system for detecting fake/spam e-commerce product reviews and scoring product authenticity across Amazon, Flipkart, and other platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
